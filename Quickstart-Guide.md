@@ -1,5 +1,3 @@
-# Quickstart Guide,
-
 ### Starting project
 
 - `mkdir <Your_new_project_name>` ( Creates directory for your project )
